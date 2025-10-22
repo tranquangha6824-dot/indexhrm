@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Vanilla JS HRM</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="app" class="app">
+      <aside class="sidebar">
+        <h2>HRM</h2>
+        <nav>
+          <ul id="menu">
+            <li data-module="dashboard">Dashboard</li>
+            <li data-module="addEmployee">Add Employee</li>
+            <li data-module="editEmployee">Edit Employee</li>
+            <li data-module="deleteEmployee">Delete Employee</li>
+            <li data-module="searchEmployee">Search Employees</li>
+            <li data-module="departments">Departments</li>
+            <li data-module="positions">Positions</li>
+            <li data-module="salary">Payroll</li>
+            <li data-module="attendance">Attendance</li>
+            <li data-module="leave">Leave Requests</li>
+            <li data-module="performance">Performance</li>
+            <li data-module="settings">Settings</li>
+            <li id="logoutBtn">Logout</li>
+          </ul>
+        </nav>
+      </aside>
+
+      <main class="main">
+        <header>
+          <h1 id="pageTitle">Dashboard</h1>
+          <div id="userInfo"></div>
+        </header>
+
+        <section id="content" class="content">
+          <!-- dynamic content rendered here -->
+        </section>
+      </main>
+    </div>
+
+    <script type="module" src="app.js"></script>
+  </body>
+</html>

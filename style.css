@@ -1,0 +1,24 @@
+:root{--sidebar-width:220px;--accent:#0366d6}
+*{box-sizing:border-box;font-family:Segoe UI,Roboto,Arial}
+body,html,#app{height:100%;margin:0}
+.app{display:flex;min-height:100vh}
+.sidebar{width:var(--sidebar-width);background:#0b2545;color:#fff;padding:1rem}
+.sidebar h2{margin:0 0 1rem}
+.sidebar ul{list-style:none;padding:0}
+.sidebar li{padding:.5rem .4rem;border-radius:4px;cursor:pointer}
+.sidebar li:hover{background:rgba(255,255,255,0.05)}
+.sidebar li.active{background:var(--accent);color:#fff}
+.main{flex:1;padding:1rem;background:#f5f7fb}
+header{display:flex;justify-content:space-between;align-items:center}
+.content{margin-top:1rem;background:#fff;padding:1rem;border-radius:6px;min-height:60vh}
+form{display:flex;flex-direction:column;gap:.6rem;max-width:720px}
+label{font-weight:600}
+input,select,textarea{padding:.4rem;border:1px solid #ccc;border-radius:4px}
+table{width:100%;border-collapse:collapse}
+th,td{padding:.5rem;border:1px solid #e6e6e6;text-align:left}
+.btn{background:var(--accent);color:#fff;padding:.4rem .6rem;border:none;border-radius:4px;cursor:pointer}
+.btn.secondary{background:#6c757d}
+.row{display:flex;gap:.6rem}
+.small{width:120px}
+.center{text-align:center}
+@media(max-width:800px){.sidebar{display:none}.main{padding:.6rem}}
